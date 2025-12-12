@@ -1,0 +1,175 @@
+   :root{
+      --card:#7fbee2;
+      --muted:#6b7280;
+      --accent:#0f766e;
+      --gold:#f59e0b;
+      --shadow: 0 6px 18px rgba(16,24,40,0.08);
+      --radius:12px;
+    }
+
+    .cover img{
+        width:105%;
+        height:auto;
+        border-radius:10px;
+        display:block;
+        border:1px solid #000000   }
+
+        h1{font-family:'UnifrakturCook', serif;font-size:36px;
+        margin:4px 0 2px;
+        color: #606a70
+    }
+
+    .na{font-size:13px;
+        color: #daf1ff
+    }
+
+    .desc{margin-top:8px;
+        color:#ffffff;
+        line-height:1.55
+    }
+.cita {
+  text-align: center;
+  font-style: italic; 
+  margin: 0 auto 1rem;
+  max-width: 800px;
+  line-height: 1.5;
+  padding: 0 1rem;
+}
+
+    .res{background:#012032;
+        border-radius:10px;
+        padding:14px;
+        margin-top:8px;
+        border:1px solid rgb(0, 0, 0)
+    }
+ 
+    span {
+    font-size: 300%;
+    color: #daf1ff;
+    font-weight: bold;
+    font-family: sans-serif;
+   -webkit-text-stroke-width: 1px;
+   -webkit-text-stroke-color: #475f6d;
+}
+img {
+  box-shadow: 0 1px 2px #0003;
+  width: 85%;
+  border-radius: 8%;
+  border: #fff34a 2px solid;
+}
+
+    body{
+        font-family:Inter,system-ui,'Segoe UI','Helvetica Neue',Arial; 
+        margin:0;
+    
+    }
+.caixa{
+        max-width:1100px;
+        margin:50px auto;
+        padding:24px
+        
+
+    }
+    .card{
+        background:var(--card);
+        border-radius:var(--radius);
+        box-shadow:var(--shadow);
+        display:flex;
+        gap:28px;
+        padding:22px
+    }
+    .cover{width:320px;flex-shrink:0}
+    .meta{
+        flex:1;
+        display:flex;
+        flex-direction:column;
+        gap:12px
+    }
+    @font-face {
+  font-family: "Arial";
+  src: local("Trajan Pro");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Perpetua Local";
+  src: local("Perpetua");
+  font-display: swap;
+}
+
+.card .meta h1,
+.meta h1 {
+  font-family: "Arial", "Cinzel", serif;
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0.25em 0;
+  line-height: 1.1;
+}
+.res,
+.res.cita {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.res.cita {
+  text-align: center;
+  font-style: italic;
+  max-width: 900px;
+  margin: 0 auto 1rem;
+}
+
+    .st{color:var(--muted);
+        font-weight:600
+    }
+
+    @media (max-width:880px){
+      .card{flex-direction:column}
+      .cover{width:100%}
+      h1{font-size:30px}
+    }
+ 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+main {
+  height: 100vh;
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+}
+
+@media (max-width: 450px) {
+  .swiper {
+    height: 270px;
+  }
+}
+
+.swiper { 
+  width: 100%; height: auto; max-width: 900px; margin: 0 auto; 
+} 
+.swiper-wrapper {
+   display: flex; 
+} 
+.swiper-slide {
+   width: 100% !important; height: auto !important; display: flex; justify-content: center; align-items: center;
+} 
+.project-img {
+   width: 100%; height: auto; display: flex; justify-content: center;
+} 
+.project-img img { 
+  width: 100%; height: auto; object-fit: cover;
+} 
+.swiper-button-next, .swiper-button-prev { 
+  color: #f59e0b;
+} 
+.swiper-pagination-bullet {
+   background: #f59e0b; 
+} 
+.swiper-pagination-bullet-active {
+   background: #daf1ff; 
+}

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="jogos.css">
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --card: #ffa600c5;
+      --muted:#6b7280;
+      --accent:#0f766e;
+      --gold:#f59e0b;
+      --shadow: 0 6px 18px rgba(16,24,40,0.08);
+      --radius:12px;
+    }
+
+    .cover img{
+        width:100%;
+        height:auto;
+        border-radius:10px;
+        display:block;
+        border:1px solid #000000   }
+
+        h1{font-family:'UnifrakturCook', serif;font-size:36px;
+        margin:4px 0 2px;
+        color: #000000
+    }
+
+    .na{font-size:13px;
+        color:#000000
+    }
+
+    .desc{margin-top:8px;
+        color:#000000;
+        line-height:1.55
+    }
+
+    .res{background:#ffffff;
+        border-radius:10px;
+        padding:14px;
+        margin-top:8px;
+        border:1px solid rgb(0, 0, 0)
+    }
+
+    .deta{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}
+    .det{background:#ffffff;border-radius:10px;padding:12px 14px;border:1px solid rgb(0, 0, 0);min-width:120px;text-align:center}
+    .det small{display:block;color:#000000;font-size:13px}
+    .det strong{display:block; color: #000000;margin-top:6px}
+ 
+    span {
+    font-size: 300%;
+    color: #ffa600;
+    font-weight: bold;
+    font-family: sans-serif;
+   -webkit-text-stroke-width: 1px;
+   -webkit-text-stroke-color: #000000;
+}
+
+img {
+  box-shadow: 0 1px 2px #0003;
+  width: 85%;
+  border-radius: 8%;
+  border: #ffa600 2px solid;
+}
+
+
+
+
+
+
+  </style>
+  <title>Street Fighter 6</title>
+ 
+</head>
+<body background="imagens/sfbc.jpg" style="background-size: cover; background-attachment: fixed;">
+  <div class="caixa">
+    <div class="card">
+      <div class="cover">
+        <img src="imagens/sf.jpg" alt="Capa">
+      </div>
+
+      <div class="meta">
+        <div class="na">Luta • Capcom </div>
+        <h1>Street Fighter 6</h1>        
+        <div class="deta">
+          <div class="det"><small>Idade sugerida</small><strong>12+</strong></div>
+          <div class="det"><small>Metacritic</small><strong>92/100</strong></div>
+
+        <div class="desc">
+          <p class="res">"Street Fighter 6, o próximo jogo da icônica série, será lançado em 2023! Participe do Fighting Ground, que foca na experiência clássica de jogos de luta com modos dos jogos anteriores da série. Dois novos modos estarão disponíveis paralelamente: World Tour, uma experiência envolvente de história single-player, e Battle Hub, que expandirá ainda mais o escopo da comunicação e do engajamento entre jogadores. Seu momento. Sua luta."</p>
+
+
+        </div>
+        </div>
+        </div>
+        </div>
+        <br><br>
+        <center><span>Imagens do Jogo</span></center>
+    
+    <main>
+             <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="project-img">
+              <img src="./imagens/sf1.jpg" alt="Foto 01">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-img">
+              <img src="./imagens/sf2.jpg" alt="Foto 02">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-img">
+              <img src="./imagens/sf3.jpg" alt="Foto 03">
+            </div>
+          </div>
+        </div>
+
+      
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    
+  </main>
+
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+  <script src="carrosel.js"></script>
+</div>
+</body>
+</html>

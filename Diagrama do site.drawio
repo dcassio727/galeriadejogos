@@ -1,0 +1,52 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.1.1 Chrome/132.0.6834.210 Electron/34.3.3 Safari/537.36" version="26.1.1">
+  <diagram name="Página-1" id="XvqXqlTd0x01ardV1nCU">
+    <mxGraphModel dx="2418" dy="949" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="75Zc9frWVNkL0htCfzQs-3" value="exibição" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="120" y="170" width="610" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-4" value="menu(cadastro/ biblio/ empresas/categorias/ sobre nós/ ped)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="121" y="170" width="610" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-5" value="*nomes" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="750" width="610" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-7" value="nome emp" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="120" y="170" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-10" value="banner de fun" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="840" y="230" width="510" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-11" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" target="75Zc9frWVNkL0htCfzQs-16">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="483" as="sourcePoint" />
+            <mxPoint x="850" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-13" value="bannner de background" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="121" y="230" width="609" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-14" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="-550" y="190" width="620" height="620" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-15" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-550" y="230" width="620" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-16" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-550" y="440" width="620" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-17" value="Actor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="-510" y="455" width="60" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-18" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-550" y="610" width="620" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="75Zc9frWVNkL0htCfzQs-19" value="Actor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="640" width="30" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

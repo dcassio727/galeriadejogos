@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tabela de Preços</title>
+
+  <style>
+    body{
+      font-family: Inter, ui-sans-serif;
+      background: linear-gradient(to left,  #cf99cf, #ac4dba);
+      color:#e6eef8;
+      padding:40px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    table{
+      width:100%;
+      max-width:1100px;
+      border-collapse:collapse;
+      background:#0d0f18;
+      border:1px solid #1c1f27;
+      box-shadow:0 4px 24px #0008;
+      font-size:15px;
+    }
+
+    thead tr{
+      background:linear-gradient(90deg,#7e2bff,#ff2d95);
+      color:white;
+    }
+
+    th,td{
+      padding:12px;
+      text-align:left;
+      vertical-align:top;
+    }
+
+    tbody tr{
+      border-top:1px solid #1f2230;
+      color:#dbe8ff;
+    }
+
+    .game-img{
+      width:110px;
+      border-radius:10px;
+      margin-bottom:6px;
+      box-shadow:0 0 18px #000c;
+      transition:transform .25s ease, box-shadow .25s ease;
+      display:block;
+      margin-left:auto;
+      margin-right:auto;
+    }
+
+    .game-img:hover{
+      transform:scale(1.06);
+      box-shadow:0 0 22px #7e2bffaa;
+    }
+
+    .game-cell{
+      text-align:center;
+      font-weight:700;
+      color:#fff;
+    }
+
+    a{
+      text-decoration:none;
+      color:#fff;
+      font-weight:700;
+    }
+
+    .price{
+      color:#7effb2;
+      font-weight:700;
+    }
+
+    .total{
+      color:#ff7ee0;
+      font-weight:700;
+    }
+
+    h2{
+      color:#fff;
+      text-align:center;
+      font-size:32px;
+      margin-bottom:20px;
+      text-shadow:0 0 12px #7e2bff88;
+    }
+  </style>
+</head>
+
+<body>
+
+<section style="width:100%; max-width:1100px;">
+  <h2>LISTAS DOS PREÇOS</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="text-align:center;">JOGOS</th>
+        <th>PREÇOS</th>
+        <th>DESCRIÇÃO</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td class="game-cell">
+          <a href="fcp.html" target="_blank">
+            <img class="game-img" src="imagens/fcp/fcp.jpeg" alt="Cyber Strike">
+          </a>
+         Far Cry Primal
+        </td>
+        <td class="price">R$145</td>
+        <td>Sobreviva à Idade da Pedra dominando feras.</td>
+      </tr>
+
+      <tr>
+        <td class="game-cell">
+          <a href="cod.html" target="_blank">
+            <img class="game-img" src="https://p2.trrsf.com/image/fget/cf/1200/1600/middle/images.terra.com/2023/09/21/call-of-duty-warzone-qhnckfwysm5x.jpg" alt="Dragon Realms">
+          </a>
+          Call Of Duty: Warzone
+        </td>
+        <td class="price">Gratuito</td>
+        <td>Battle royale frenético com tiroteios intensos online.</td>
+      </tr>
+
+      <tr>
+        <td class="game-cell">
+          <a href="b4.html" target="_blank">
+            <img class="game-img" src="imagens/b4/cap.png" alt="Pixel Racers">
+          </a>
+          Battlefield 4
+        </td>
+        <td class="price">R$200</td>
+        <td>Guerra moderna explosiva com combate tático intenso.</td>
+      </tr>
+
+      <tr>
+        <td class="game-cell">
+          <a href="re4.html" target="_blank">
+            <img class="game-img" src="imagens/re4/cap.jpeg" alt="Galaxy Riders">
+          </a>
+          Resident Evil 4
+        </td>
+        <td class="price">R$170</td>
+        <td>Terror e ação contra hordas infectadas implacáveis.</td>
+      </tr>
+
+      <tr>
+        <td class="game-cell">
+          <a href="dl.html" target="_blank">
+            <img class="game-img" src="imagens/dl/cap.jpeg" alt="Galaxy Riders">
+          </a>
+          Dying Light
+        </td>
+        <td class="price">R$130</td>
+        <td>Parkour e sobrevivência contra hordas de zumbis.</td>
+      </tr>
+
+<tr>
+        <td class="game-cell">
+          <a href="ln2.html" target="_blank">
+            <img class="game-img" src="imagens/lt2/CAP.jpeg" alt="Galaxy Riders">
+          </a>
+          little Nightmares 2 
+        </td>
+        <td class="price">R$128</td>
+        <td>Terror atmosférico em um mundo distorcido e sombrio.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="r.html" target="_blank">
+            <img class="game-img" src="imagens/R/CAP.jpeg" alt="Galaxy Riders">
+          </a>
+          R.E.P.O
+        </td>
+        <td class="price">R$33</td>
+        <td>Investigação sombria com criaturas hostis e tensão.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="pk.html" target="_blank">
+            <img class="game-img" src="imagens/PK/CAP.jpeg" alt="Galaxy Riders">
+          </a>
+          PEAK
+        </td>
+        <td class="price">R$24</td>
+        <td>Escalada intensa enfrentando desafios extremos naturais.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="gb.html" target="_blank">
+            <img class="game-img" src="imagens/gb/cap.jpg" alt="Galaxy Riders">
+          </a>
+          Gang Beasts
+        </td>
+        <td class="price">R$24</td>
+        <td>Lutas caóticas e hilárias em arenas coloridas.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="fifa.html" target="_blank">
+            <img class="game-img" src="imagens/fifa5/cap.jpeg" alt="Galaxy Riders">
+          </a>
+          FIFA 25  
+        </td>
+        <td class="price">R$300</td>
+        <td>Futebol realista com partidas competitivas dinâmicas.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="mk.html" target="_blank">
+            <img class="game-img" src="imagens/mk/cap.jpeg" alt="Galaxy Riders">
+          </a>
+          Mario Strikers 
+        </td>
+        <td class="price">R$300</td>
+        <td>Futebol caótico com habilidades especiais explosivas.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="sk.html" target="_blank">
+            <img class="game-img" src="imagens/sk/cap.jpeg" alt="Galaxy Riders">
+          </a>
+          Tony Hawk Pro Skater 3+4
+        </td>
+        <td class="price">R$270</td>
+        <td>Manobras radicais com combos rápidos e precisos.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="sr.html" target="_blank">
+            <img class="game-img" src="imagens/sr/cap.jpeg" alt="Galaxy Riders">
+          </a>
+          Sonic Riders
+        </td>
+        <td class="price">R$100</td>
+        <td>Corridas aéreas velozes em pranchas futuristas.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="ns.html" target="_blank">
+            <img class="game-img" src="imagens/ns/cap.jpeg" alt="Galaxy Riders">
+          </a>
+          Need For Speed Underground
+        </td>
+        <td class="price">R$50</td>
+        <td>Corridas urbanas ilegais com tunagem completa.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="mk.html" target="_blank">
+            <img class="game-img" src="imagens/mk/cap.jpeg" alt="Galaxy Riders">
+          </a>
+          Mario Kart Wii
+        </td>
+        <td class="price">R$300</td>
+        <td>Corridas caóticas com itens e pistas icônicas.</td>
+      </tr>
+
+      <tr>
+        <td class="game-cell">
+          <a href="ds.html" target="_blank">
+            <img class="game-img" src="imagens/ds.jpg" alt="Galaxy Riders">
+          </a>
+          Dark-Souls 3
+        </td>
+        <td class="price">R$230</td>
+        <td>Desafios brutais em um mundo sombrio decadente.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="er.html" target="_blank">
+            <img class="game-img" src="imagens/er.jpg" alt="Galaxy Riders">
+          </a>
+           Elden Ring
+        </td>
+        <td class="price">R$275</td>
+        <td>Mundo aberto vasto com combates difíceis lendários.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="act.html" target="_blank">
+            <img class="game-img" src="imagens/act.jpg" alt="Galaxy Riders">
+          </a>
+          another Crabs Treasure
+        </td>
+        <td class="price">R$70</td>
+        <td>Alma-like aquático com um caranguejo guerreiro.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="dc.html" target="_blank">
+            <img class="game-img" src="imagens/dc.jpg" alt="Galaxy Riders">
+          </a>
+          Dead Cells 
+        </td>
+        <td class="price">R$48</td>
+        <td>Roguelike ágil com ação rápida e mutável.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="ror.html" target="_blank">
+            <img class="game-img" src="imagens/ror.jpg" alt="Galaxy Riders">
+          </a>
+          Risk Of Rain
+        </td>
+        <td class="price">R$60</td>
+        <td>Caos crescente em batalhas roguelike desafiadoras.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="etg.html" target="_blank">
+            <img class="game-img" src="imagens/etg.jpg" alt="Galaxy Riders">
+          </a>
+          Enter The Gungeo
+        </td>
+        <td class="price">R$47</td>
+        <td>Tiro frenético repleto de armas absurdas.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="pfr.html" target="_blank">
+            <img class="game-img" src="imagens/pfr.jpg" alt="Galaxy Riders">
+          </a>
+         Pokemon FireRed
+        </td>
+        <td class="price">R$300</td>
+        <td>Aventura clássica capturando Pokémon e vencendo ginásios.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="mrf.html" target="_blank">
+            <img class="game-img" src="imagens/mrf.jpg" alt="Galaxy Riders">
+          </a>
+          Metaphor ReFantazio
+        </td>
+        <td class="price">R$300</td>
+        <td>Fantasia profunda com batalhas estratégicas estilizadas.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="p3r.html" target="_blank">
+            <img class="game-img" src="imagens/p3r.jpg" alt="Galaxy Riders">
+          </a>
+          Persona 3 Reload
+        </td>
+        <td class="price">R$300</td>
+        <td>RPG escolar com combate e drama sobrenatural.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="bayonetta.html" target="_blank">
+            <img class="game-img" src="imagens/bayonetta.jpg" alt="Galaxy Riders">
+          </a>
+          bayonetta 
+        </td>
+        <td class="price">R$90</td>
+        <td>Ação estilosa com combos insanos e bruxaria.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="dmc.html" target="_blank">
+            <img class="game-img" src="imagens/dmc.jpg" alt="Galaxy Riders">
+          </a>
+          Devil May Cry 5 
+        </td>
+        <td class="price">R$170</td>
+        <td>Hack’n’slash veloz com combos espetaculares estilosos.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="mgr.html" target="_blank">
+            <img class="game-img" src="imagens/mgr.jpg" alt="Galaxy Riders">
+          </a>
+          Metal Gear Rising
+        </td>
+        <td class="price">R$50</td>
+        <td>Espadadas insanas com ação explosiva acelerada.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="tekken.html" target="_blank">
+            <img class="game-img" src="imagens/tekken.jpg" alt="Galaxy Riders">
+          </a>
+          Tekken7 
+        </td>
+        <td class="price">R$163</td>
+        <td>Lutas técnicas intensas com personagens variados.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="sf6.html" target="_blank">
+            <img class="game-img" src="imagens/sf.jpg" alt="Galaxy Riders">
+          </a>
+          street fighter 6 
+        </td>
+        <td class="price">R$180</td>
+        <td>Combate competitivo moderno com estilo renovado.</td>
+      </tr><tr>
+        <td class="game-cell">
+          <a href="mk11.html" target="_blank">
+            <img class="game-img" src="imagens/mk.jpg" alt="Galaxy Riders">
+          </a>
+          Mortal Kombat 11
+        </td>
+        <td class="price">R$230</td>
+        <td>Lutas brutais com fatalities cinematográficos impactantes.</td>
+      </tr>
+
+<tr>
+        <td class="game-cell">
+          <a href="MarioOdissey.html" target="_blank">
+            <img class="game-img" src="imagens/Mario_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Mario Odissey 
+        </td>
+        <td class="price">R$300</td>
+        <td>Plataforma 3D colorida e divertida de exploração.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="CrashTrilogy.html" target="_blank">
+            <img class="game-img" src="imagens/Crash_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Crash N'Sane Triology 
+        </td>
+        <td class="price">R$220</td>
+        <td>Plataforma clássica, desafios e diversão nostálgica.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="KIrbyForgottenLand.html" target="_blank">
+            <img class="game-img" src="imagens/Kirby_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Kirby 
+        </td>
+        <td class="price">R$350</td>
+        <td>Aventura fofa, poderes absorventes e batalhas.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="Blasphemous.html" target="_blank">
+            <img class="game-img" src="imagens/Blas_Capa.jpg" alt="Galaxy Riders">
+          </a>
+         Blasphemous 
+        </td>
+        <td class="price">R$134</td>
+        <td>Ação sombria, combates difíceis e atmosfera gótica.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="HollowKnight.html" target="_blank">
+            <img class="game-img" src="imagens/HK_Capa.jpg" alt="Galaxy Riders">
+          </a>
+         Hollow Knight 
+        </td>
+        <td class="price">R$47</td>
+        <td>Metroidvania profundo, exploração sombria e combates precisos.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="Silksong.htmltarget="_blank">
+            <img class="game-img" src="imagens/HKS_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Hollow Knight Silksong
+        </td>
+        <td class="price">R$60</td>
+        <td>Sequência, exploração intensa e combate ágil.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="Sekiro.html" target="_blank">
+            <img class="game-img" src="imagens/Sekiro_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Sekiro
+        </td>
+        <td class="price">R$274</td>
+        <td>Ação desafiadora, samurais e furtividade estratégica.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="TheLastOfUs.html" target="_blank">
+            <img class="game-img" src="imagens/TheLast_Capa.jpg" alt="Galaxy Riders">
+          </a>
+         The Last Of Us 
+        </td>
+        <td class="price">R$200</td>
+        <td>Aventura emocional, sobrevivência e narrativa intensa.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="Assassin'sCreed.html" target="_blank">
+            <img class="game-img" src="imagens/Assassins_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Assassins Creed Bloodlines
+        </td>
+        <td class="price">R$130</td>
+        <td>Ação histórica, furtividade e missões estratégicas.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="ClashRoyale.html" target="_blank">
+            <img class="game-img" src="imagens/Clash_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Clash Royale 
+        </td>
+        <td class="price">Gratuito</td>
+        <td>Estratégia em tempo real com cartas.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="BralwStars.html" target="_blank">
+            <img class="game-img" src="imagens/Brawl_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Brawl Stars 
+        </td>
+        <td class="price">Gratuito</td>
+        <td>Ação multiplayer rápida e competitiva.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="SonicDash.html" target="_blank">
+            <img class="game-img" src="imagens/Sonic_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Sonic Dash
+        </td>
+        <td class="price">Gratuito</td>
+        <td>Corrida infinita, velocidade e obstáculos divertidos.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="Terraria.html" target="_blank">
+            <img class="game-img" src="imagens/Terra_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Terraria 
+        </td>
+        <td class="price">R$33</td>
+        <td>Exploração, construção, crafting e combate 2D.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="Minecraft.html" target="_blank">
+            <img class="game-img" src="imagens/Mine_Capa.jpg" alt="Galaxy Riders">
+          </a>
+          Minecraft
+        </td>
+        <td class="price">R$30</td>
+        <td>Criatividade, construção, sobrevivência e aventura infinita.</td>
+      </tr>
+<tr>
+        <td class="game-cell">
+          <a href="DontStarveTogether.html" target="_blank">
+            <img class="game-img" src="imagens/Dont_Capa.jpg" alt="Galaxy Riders">
+          </a>
+           Don't Starve Together
+        </td>
+        <td class="price">R$28</td>
+        <td>Sobrevivência cooperativa, crafting e perigos constantes.</td>
+      </tr>
+
+
+
+    </tbody>
+  </table>
+</section>
+
+</body>
+</html>

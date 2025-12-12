@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="Form.css" media="">
+  <title>Formulário</title>
+</head>
+
+<body>
+  <div>
+    <h1 id="titulo">Cadastro</h1>
+    <p id="subtitulo">Mundo dos Jogos!</p>
+    <br>
+  </div>
+  
+  <form>
+    <fieldset class="grupo">
+      <div class="campo">
+      <label for="nome"> <strong>Nome de usuario:</strong> </label>
+    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+    <br>
+        <div class="campo">
+      <label for="email"> <strong>E-mail:</strong> </label>
+    <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+       <br> 
+    <div class="campo">
+      <label for="senha"> <strong>Crie senha:</strong> </label>
+    <input type="password" id="senha" name="senha" placeholder="Conter exemplo:(*,#,@,&,123 e letra mauscula)" required>
+  </fieldset>
+    <div class="campo">
+    <label for="nascimento"> <strong>Data de nascimento:</strong> </label>
+    <input type="date" id="nascimento" name="nascimento" required>
+      </div>
+      </div>
+      </div>
+      </div>
+     
+    <div class="campo">
+    <label for="idade"><strong>Idade:</strong></label>
+    <select id="idade" name="idade" required>
+      <option value="">Selecione...</option>
+      <option value="10-15">10 á 15</option>
+      <option value="15-18">15 á 18</option>
+      <option value="18-21">18 á 21</option>
+      <option value="30+">30+</option>
+    </select>
+    </div>
+
+    <div class="campo">
+    <label for="genero"><strong>Gênero:</strong></label>
+    <select id="genero" name="genero" required>
+      <option value="">Selecione...</option>
+      <option value="masculino">Masculino</option>
+      <option value="feminino">Feminino</option>
+      <option value="outro">Outro</option>
+    </select>
+    </div>
+
+    <div class="campo">
+    <label for="generos_jogos"><strong>Gêneros de jogos que gosta:</strong></label>
+    <input type="text" id="generos_jogos" name="generos_jogos" placeholder="Ex: RPG, FPS, Estratégia..." required>
+    </div>
+
+    <div class="campo">
+    <label><strong>Plataformas favoritas:</strong></label>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="plataformas" value="pc"> PC</label>
+      <label><input type="checkbox" name="plataformas" value="console"> Console</label>
+      <label><input type="checkbox" name="plataformas" value="mobile"> Mobile</label>
+    </div>
+    </div>
+
+    <div class="campo">
+    <label for="tempo_jogo"><strong>Tempo médio de jogo por dia:</strong></label>
+    <select id="tempo_jogo" name="tempo_jogo" required>
+      <option value="">Selecione...</option>
+      <option value="<1">Menos de 1h</option>
+      <option value="1-2">1–2 horas</option>
+      <option value="2-4">2–4 horas</option>
+      <option value=">4">Mais de 4 horas</option>
+    </select>
+    </div>
+
+    <div class="campo">
+    <label><strong>Prefere jogar online?</strong></label>
+    <div class="radio-group">
+      <label><input type="radio" name="pref_online" value="sim" required> Sim</label>
+      <label><input type="radio" name="pref_online" value="nao"> Não</label>
+    </div>
+    </div>
+
+    <div class="campo">
+    <label for="observacoes"><strong>Observações / Comentários:</strong></label>
+    <textarea id="observacoes" name="observacoes" placeholder="Escreva algo sobre suas preferências..." rows="3"></textarea>
+    </div>
+
+    <div class="campo">
+    <label for="estado"><strong>Estado:</strong></label>
+    <select id="estado" name="estado" required>
+      <option value="">Selecione...</option>
+      <option value="AC">Acre (AC)</option>
+      <option value="AL">Alagoas (AL)</option>
+      <option value="AP">Amapá (AP)</option>
+      <option value="AM">Amazonas (AM)</option>
+      <option value="BA">Bahia (BA)</option>
+      <option value="CE">Ceará (CE)</option>
+      <option value="DF">Distrito Federal (DF)</option>
+      <option value="ES">Espírito Santo (ES)</option>
+      <option value="GO">Goiás (GO)</option>
+      <option value="MA">Maranhão (MA)</option>
+      <option value="MT">Mato Grosso (MT)</option>
+      <option value="MS">Mato Grosso do Sul (MS)</option>
+      <option value="MG">Minas Gerais (MG)</option>
+      <option value="PA">Pará (PA)</option>
+      <option value="PB">Paraíba (PB)</option>
+      <option value="PR">Paraná (PR)</option>
+      <option value="PE">Pernambuco (PE)</option>
+      <option value="PI">Piauí (PI)</option>
+      <option value="RJ">Rio de Janeiro (RJ)</option>
+      <option value="RN">Rio Grande do Norte (RN)</option>
+      <option value="RS">Rio Grande do Sul (RS)</option>
+      <option value="RO">Rondônia (RO)</option>
+      <option value="RR">Roraima (RR)</option>
+      <option value="SC">Santa Catarina (SC)</option>
+      <option value="SP">São Paulo (SP)</option>
+      <option value="SE">Sergipe (SE)</option>
+      <option value="TO">Tocantins (TO)</option>
+    </select>
+    </div><br>
+    
+    <button type="submit" class="botao">Concluir</button>
+    <button type="reset">Limpar</button>
+  </form>
+</body>
+</html>
